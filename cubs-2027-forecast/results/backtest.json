@@ -1,0 +1,91 @@
+{
+ "off_slope": 0.009,
+ "def_slope": 0.0144,
+ "team_seasons": 270,
+ "mae": 8.2,
+ "mae_all_81": 10.54,
+ "mae_last_year": 9.73,
+ "mae_last_year_regressed": 8.71,
+ "correlation": 0.63,
+ "cover80": 0.815,
+ "cover50": 0.459,
+ "cubs": [
+  {
+   "season": 2017,
+   "predicted": 94.9,
+   "actual": 92.0
+  },
+  {
+   "season": 2018,
+   "predicted": 91.6,
+   "actual": 94.4
+  },
+  {
+   "season": 2019,
+   "predicted": 83.7,
+   "actual": 84.0
+  },
+  {
+   "season": 2021,
+   "predicted": 83.4,
+   "actual": 71.0
+  },
+  {
+   "season": 2022,
+   "predicted": 74.4,
+   "actual": 74.0
+  },
+  {
+   "season": 2023,
+   "predicted": 76.6,
+   "actual": 83.0
+  },
+  {
+   "season": 2024,
+   "predicted": 79.8,
+   "actual": 83.0
+  },
+  {
+   "season": 2025,
+   "predicted": 86.9,
+   "actual": 92.0
+  },
+  {
+   "season": 2026,
+   "predicted": 86.2,
+   "actual": 89.0
+  }
+ ],
+ "playoff_calibration": [
+  {
+   "bin": "(0.0, 0.15]",
+   "n": 39,
+   "predicted": 0.09,
+   "actual": 0.1
+  },
+  {
+   "bin": "(0.15, 0.3]",
+   "n": 67,
+   "predicted": 0.22,
+   "actual": 0.27
+  },
+  {
+   "bin": "(0.3, 0.45]",
+   "n": 52,
+   "predicted": 0.38,
+   "actual": 0.29
+  },
+  {
+   "bin": "(0.45, 0.6]",
+   "n": 60,
+   "predicted": 0.52,
+   "actual": 0.52
+  },
+  {
+   "bin": "(0.6, 1.0]",
+   "n": 52,
+   "predicted": 0.74,
+   "actual": 0.77
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+team,abbr,name,league,division
+133,ATH,Athletics,AL,West
+134,PIT,Pittsburgh Pirates,NL,Central
+135,SD,San Diego Padres,NL,West
+136,SEA,Seattle Mariners,AL,West
+137,SF,San Francisco Giants,NL,West
+138,STL,St. Louis Cardinals,NL,Central
+139,TB,Tampa Bay Rays,AL,East
+140,TEX,Texas Rangers,AL,West
+141,TOR,Toronto Blue Jays,AL,East
+142,MIN,Minnesota Twins,AL,Central
+143,PHI,Philadelphia Phillies,NL,East
+144,ATL,Atlanta Braves,NL,East
+145,CWS,Chicago White Sox,AL,Central
+146,MIA,Miami Marlins,NL,East
+147,NYY,New York Yankees,AL,East
+158,MIL,Milwaukee Brewers,NL,Central
+108,LAA,Los Angeles Angels,AL,West
+109,AZ,Arizona Diamondbacks,NL,West
+110,BAL,Baltimore Orioles,AL,East
+111,BOS,Boston Red Sox,AL,East
+112,CHC,Chicago Cubs,NL,Central
+113,CIN,Cincinnati Reds,NL,Central
+114,CLE,Cleveland Guardians,AL,Central
+115,COL,Colorado Rockies,NL,West
+116,DET,Detroit Tigers,AL,Central
+117,HOU,Houston Astros,AL,West
+118,KC,Kansas City Royals,AL,Central
+119,LAD,Los Angeles Dodgers,NL,West
+120,WSH,Washington Nationals,NL,East
+121,NYM,New York Mets,NL,East
