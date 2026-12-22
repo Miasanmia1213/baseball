@@ -28,6 +28,11 @@
    "over120": 60,
    "over140": 22,
    "fld": 11.6,
+   "war": 6.4,
+   "war_range": [
+    3.5,
+    9.3
+   ],
    "last": 156,
    "better": 6
   },
@@ -59,6 +64,11 @@
    "over120": 37,
    "over140": 8,
    "fld": 1.7,
+   "war": 1.6,
+   "war_range": [
+    -0.2,
+    3.6
+   ],
    "last": 112,
    "better": 54
   },
@@ -90,6 +100,11 @@
    "over120": 24,
    "over140": 4,
    "fld": 4.1,
+   "war": 3.1,
+   "war_range": [
+    1.0,
+    5.2
+   ],
    "last": 128,
    "better": 13
   },
@@ -121,6 +136,11 @@
    "over120": 12,
    "over140": 1,
    "fld": 5.5,
+   "war": 3.1,
+   "war_range": [
+    1.1,
+    5.2
+   ],
    "last": 88,
    "better": 72
   },
@@ -152,6 +172,11 @@
    "over120": 33,
    "over140": 10,
    "fld": 0.0,
+   "war": 1.8,
+   "war_range": [
+    -0.2,
+    4.0
+   ],
    "last": null,
    "better": null
   },
@@ -183,6 +208,11 @@
    "over120": 9,
    "over140": 1,
    "fld": 5.6,
+   "war": 2.9,
+   "war_range": [
+    1.1,
+    4.8
+   ],
    "last": 93,
    "better": 50
   },
@@ -214,6 +244,11 @@
    "over120": 18,
    "over140": 4,
    "fld": 1.2,
+   "war": 1.1,
+   "war_range": [
+    -0.4,
+    2.7
+   ],
    "last": 106,
    "better": 40
   },
@@ -245,6 +280,11 @@
    "over120": 17,
    "over140": 3,
    "fld": 1.0,
+   "war": 0.2,
+   "war_range": [
+    -1.2,
+    1.7
+   ],
    "last": 100,
    "better": 48
   },
@@ -276,6 +316,11 @@
    "over120": 11,
    "over140": 2,
    "fld": 0.3,
+   "war": 1.5,
+   "war_range": [
+    0.2,
+    2.8
+   ],
    "last": 106,
    "better": 27
   },
@@ -307,6 +352,11 @@
    "over120": 20,
    "over140": 6,
    "fld": -0.3,
+   "war": 1.1,
+   "war_range": [
+    0.1,
+    2.2
+   ],
    "last": 85,
    "better": 68
   },
@@ -338,6 +388,11 @@
    "over120": 17,
    "over140": 6,
    "fld": 0.1,
+   "war": 0.6,
+   "war_range": [
+    -0.3,
+    1.7
+   ],
    "last": null,
    "better": null
   },
@@ -369,6 +424,11 @@
    "over120": 11,
    "over140": 4,
    "fld": 0.0,
+   "war": 0.3,
+   "war_range": [
+    -0.4,
+    1.2
+   ],
    "last": null,
    "better": null
   },
@@ -400,6 +460,11 @@
    "over120": 15,
    "over140": 5,
    "fld": -0.4,
+   "war": -0.1,
+   "war_range": [
+    -0.8,
+    0.7
+   ],
    "last": null,
    "better": null
   },
@@ -431,6 +496,11 @@
    "over120": 18,
    "over140": 7,
    "fld": -7.0,
+   "war": 0.2,
+   "war_range": [
+    -0.5,
+    0.9
+   ],
    "last": 78,
    "better": 63
   },
@@ -462,6 +532,11 @@
    "over120": 9,
    "over140": 4,
    "fld": 1.0,
+   "war": 0.0,
+   "war_range": [
+    -0.3,
+    0.5
+   ],
    "last": null,
    "better": null
   },
@@ -493,6 +568,11 @@
    "over120": 18,
    "over140": 8,
    "fld": 0.6,
+   "war": 0.2,
+   "war_range": [
+    -0.2,
+    0.6
+   ],
    "last": null,
    "better": null
   }
@@ -534,6 +614,11 @@
    "under35": 52,
    "over5": 6,
    "ip150": 57,
+   "war": 2.4,
+   "war_range": [
+    0.5,
+    4.1
+   ],
    "last": 4.03,
    "better": 74
   },
@@ -556,6 +641,11 @@
    "under35": 26,
    "over5": 18,
    "ip150": 35,
+   "war": 1.2,
+   "war_range": [
+    0.1,
+    2.4
+   ],
    "last": 5.96,
    "better": 96
   },
@@ -578,6 +668,11 @@
    "under35": 20,
    "over5": 33,
    "ip150": 46,
+   "war": 0.6,
+   "war_range": [
+    -1.0,
+    2.4
+   ],
    "last": null,
    "better": null
   },
@@ -600,6 +695,11 @@
    "under35": 30,
    "over5": 20,
    "ip150": 0,
+   "war": 1.0,
+   "war_range": [
+    0.1,
+    2.1
+   ],
    "last": null,
    "better": null
   },
@@ -622,6 +722,11 @@
    "under35": 52,
    "over5": 10,
    "ip150": 0,
+   "war": 1.3,
+   "war_range": [
+    0.2,
+    2.3
+   ],
    "last": null,
    "better": null
   },
@@ -644,6 +749,11 @@
    "under35": 27,
    "over5": 21,
    "ip150": 0,
+   "war": 0.7,
+   "war_range": [
+    -0.0,
+    1.5
+   ],
    "last": 3.63,
    "better": 32
   },
@@ -666,6 +776,11 @@
    "under35": 49,
    "over5": 15,
    "ip150": 0,
+   "war": 0.8,
+   "war_range": [
+    0.1,
+    1.4
+   ],
    "last": null,
    "better": null
   },
@@ -688,6 +803,11 @@
    "under35": 32,
    "over5": 30,
    "ip150": 0,
+   "war": 0.3,
+   "war_range": [
+    -0.1,
+    0.9
+   ],
    "last": null,
    "better": null
   },
@@ -710,6 +830,11 @@
    "under35": 31,
    "over5": 26,
    "ip150": 2,
+   "war": 0.4,
+   "war_range": [
+    -0.0,
+    1.1
+   ],
    "last": null,
    "better": null
   },
@@ -732,6 +857,11 @@
    "under35": 39,
    "over5": 13,
    "ip150": 6,
+   "war": 0.9,
+   "war_range": [
+    0.1,
+    1.8
+   ],
    "last": 3.69,
    "better": 47
   },
@@ -754,6 +884,11 @@
    "under35": 53,
    "over5": 13,
    "ip150": 1,
+   "war": 0.8,
+   "war_range": [
+    0.2,
+    1.6
+   ],
    "last": 1.85,
    "better": 9
   },
@@ -776,6 +911,11 @@
    "under35": 34,
    "over5": 31,
    "ip150": 0,
+   "war": 0.2,
+   "war_range": [
+    -0.1,
+    0.5
+   ],
    "last": null,
    "better": null
   },
@@ -798,6 +938,11 @@
    "under35": 36,
    "over5": 29,
    "ip150": 0,
+   "war": 0.2,
+   "war_range": [
+    -0.1,
+    0.6
+   ],
    "last": null,
    "better": null
   },
@@ -820,6 +965,11 @@
    "under35": 35,
    "over5": 31,
    "ip150": 0,
+   "war": 0.1,
+   "war_range": [
+    -0.1,
+    0.5
+   ],
    "last": null,
    "better": null
   },
@@ -842,6 +992,11 @@
    "under35": 52,
    "over5": 12,
    "ip150": 0,
+   "war": 0.6,
+   "war_range": [
+    0.1,
+    1.1
+   ],
    "last": 3.64,
    "better": 57
   },
@@ -864,6 +1019,11 @@
    "under35": 49,
    "over5": 14,
    "ip150": 0,
+   "war": 0.5,
+   "war_range": [
+    0.1,
+    1.0
+   ],
    "last": 3.88,
    "better": 62
   },
@@ -886,6 +1046,11 @@
    "under35": 44,
    "over5": 15,
    "ip150": 0,
+   "war": 0.5,
+   "war_range": [
+    0.0,
+    1.0
+   ],
    "last": 3.36,
    "better": 39
   },
@@ -908,6 +1073,11 @@
    "under35": 38,
    "over5": 20,
    "ip150": 0,
+   "war": 0.3,
+   "war_range": [
+    -0.1,
+    0.7
+   ],
    "last": 3.14,
    "better": 27
   },
@@ -930,6 +1100,11 @@
    "under35": 41,
    "over5": 21,
    "ip150": 0,
+   "war": 0.3,
+   "war_range": [
+    -0.1,
+    0.7
+   ],
    "last": 6.18,
    "better": 94
   },
@@ -952,6 +1127,11 @@
    "under35": 45,
    "over5": 21,
    "ip150": 0,
+   "war": 0.3,
+   "war_range": [
+    -0.1,
+    0.6
+   ],
    "last": null,
    "better": null
   },
@@ -974,6 +1154,11 @@
    "under35": 47,
    "over5": 18,
    "ip150": 0,
+   "war": 0.3,
+   "war_range": [
+    0.0,
+    0.7
+   ],
    "last": 5.66,
    "better": 90
   },
@@ -996,6 +1181,11 @@
    "under35": 43,
    "over5": 23,
    "ip150": 0,
+   "war": 0.2,
+   "war_range": [
+    -0.1,
+    0.5
+   ],
    "last": 5.3,
    "better": 82
   },
@@ -1018,6 +1208,11 @@
    "under35": 42,
    "over5": 29,
    "ip150": 0,
+   "war": 0.1,
+   "war_range": [
+    -0.1,
+    0.2
+   ],
    "last": null,
    "better": null
   },
@@ -1040,6 +1235,11 @@
    "under35": 46,
    "over5": 26,
    "ip150": 0,
+   "war": 0.1,
+   "war_range": [
+    -0.1,
+    0.3
+   ],
    "last": null,
    "better": null
   },
@@ -1062,6 +1262,11 @@
    "under35": 44,
    "over5": 28,
    "ip150": 0,
+   "war": 0.1,
+   "war_range": [
+    -0.0,
+    0.2
+   ],
    "last": 9.37,
    "better": 99
   },
@@ -1084,6 +1289,11 @@
    "under35": 41,
    "over5": 30,
    "ip150": 0,
+   "war": 0.0,
+   "war_range": [
+    -0.1,
+    0.2
+   ],
    "last": null,
    "better": null
   },
@@ -1106,6 +1316,11 @@
    "under35": 50,
    "over5": 24,
    "ip150": 0,
+   "war": 0.1,
+   "war_range": [
+    -0.0,
+    0.1
+   ],
    "last": null,
    "better": null
   },
@@ -1128,6 +1343,11 @@
    "under35": 48,
    "over5": 25,
    "ip150": 0,
+   "war": 0.1,
+   "war_range": [
+    -0.0,
+    0.1
+   ],
    "last": 4.79,
    "better": 72
   },
@@ -1150,6 +1370,11 @@
    "under35": 36,
    "over5": 36,
    "ip150": 0,
+   "war": -0.0,
+   "war_range": [
+    -0.1,
+    0.1
+   ],
    "last": 7.34,
    "better": 90
   },
@@ -1172,6 +1397,11 @@
    "under35": 46,
    "over5": 28,
    "ip150": 0,
+   "war": 0.0,
+   "war_range": [
+    -0.0,
+    0.1
+   ],
    "last": null,
    "better": null
   },
@@ -1194,6 +1424,11 @@
    "under35": 45,
    "over5": 29,
    "ip150": 0,
+   "war": 0.0,
+   "war_range": [
+    -0.0,
+    0.1
+   ],
    "last": 5.4,
    "better": 77
   }

@@ -1,6 +1,6 @@
 """선수별 2027시즌: 타자는 타석 단위, 투수는 시즌 자책점 단위로 성적을 만든다."""
 import numpy as np
-from .league import US, park_factors
+from .league import RUNS, US, park_factors
 from .projections import history, params
 from .season import HITTERS, LEAGUE_MEAN, PITCHERS, SEASON_RUNS, YEAR, playing_time, talent
 
@@ -8,6 +8,10 @@ EVENTS = ["bb", "hbp", "s1", "d2", "d3", "hr"]
 WOBA = dict(bb=.70, hbp=.70, s1=.90, d2=1.25, d3=1.60, hr=2.00)     # Statcast woba_value
 LG = dict(woba=.3157, scale=1.248, rpa=.1184, era=4.18)              # 2026년 메이저리그
 ER_SPREAD = 2.1                                                       # 시즌 자책점의 분산/평균
+RUNS_PER_WIN = 9.7
+POSITION = dict(C=12.5, SS=7.5, CF=2.5, LF=-7.5, RF=-7.5, DH=-17.5) | {"2B": 2.5, "3B": 2.5, "1B": -12.5}    # 600타석당 포지션 조정 득점
+REPLACEMENT = 18.5                                                    # 600타석당 대체 선수보다 나은 몫
+REPLACEMENT_SP, REPLACEMENT_RP = 126, 112                             # 대체 수준 투수(100 = 리그 평균)
 HALF = (1 + park_factors(YEAR - 1)[US]) / 2                           # 리글리필드에서 절반을 뛰는 효과
 
 
@@ -62,13 +66,14 @@ def hitters(n, rng):
         ab = np.maximum(m - (on - hits), 1)
         y = 100 * ((num / np.maximum(m, 1) - LG["woba"]) / LG["scale"] / LG["rpa"] + 2 - HALF)
         W[k], H[k], P[k] = y, x, m
+        war = m * ((y - 100) / 100 * LG["rpa"] + (h.bsr + h.fld + POSITION[h.pos] + REPLACEMENT) / 600) / RUNS_PER_WIN
         a = last.loc[h.id] if h.id in last.index and last.pa[h.id] >= 50 else None
         y, hr = y[ok], x[ok]
         rows[k] = dict(name=h["name"], role=h.role, proj=round(float(h.proj)), pa=round(float(m.mean())), played=pct(ok), wrc=quant(y, 0),
                        avg=round(float((hits[ok] / ab[ok]).mean()), 3), obp=round(float((on[ok] / m[ok]).mean()), 3),
                        slg=round(float((bases[ok] / ab[ok]).mean()), 3), hr=[int(z) for z in np.quantile(hr, [.1, .5, .9])],
                        hr20=pct(hr >= 20), hr30=pct(hr >= 30), hr40=pct(hr >= 40), over100=pct(y >= 100), over120=pct(y >= 120), over140=pct(y >= 140),
-                       fld=round(float(h.fld), 1), last=None if a is None else round(float(a.wrc)), better=None if a is None else pct(y > a.wrc))
+                       fld=round(float(h.fld), 1), war=round(float(war.mean()), 1), war_range=[round(float(z), 1) for z in np.quantile(war, [.1, .9])], last=None if a is None else round(float(a.wrc)), better=None if a is None else pct(y > a.wrc))
     names = list(W)
     A, B, C = (np.array([d[k] for k in names]) for d in (W, H, P))
     reg = C >= 400
@@ -99,9 +104,12 @@ def pitchers(n, rng):
         a = last.loc[p.id] if p.id in last.index and last.ip[p.id] >= 15 else None
         era = None if a is None else 9 * a.er / a.ip
         x = e[ok]
+        start = s * 5.27
+        relief = ip.get(k, np.zeros(n))
+        war = ((REPLACEMENT_SP - t[k]) * start + (REPLACEMENT_RP - t[k]) * relief) / 100 * RUNS / 9 / RUNS_PER_WIN
         rows[k] = dict(name=p["name"], role=p.role, proj=round(float(p.proj)), proj_era=round(float(np.mean(to_era(p.proj, fld))), 2), starts=round(float(s.mean()), 1),
                        ip=round(float(inn.mean())), played=pct(ok), era=quant(x, 2), under3=pct(x < 3), under35=pct(x < 3.5), over5=pct(x >= 5),
-                       ip150=pct(inn >= 150), last=None if a is None else round(float(era), 2), better=None if a is None else pct(x < era))
+                       ip150=pct(inn >= 150), war=round(float(war.mean()), 1), war_range=[round(float(z), 1) for z in np.quantile(war, [.1, .9])], last=None if a is None else round(float(era), 2), better=None if a is None else pct(x < era))
     s = [k for k in gs if PITCHERS.role[k] == "main"]
     return rows, dict(ace=pct(np.array([(E[k] < 3.25) & (I[k] >= 140) for k in s]).any(0)), two_150=pct(sum(I[k] >= 150 for k in s) >= 2),
                       none_150=pct(sum(I[k] >= 150 for k in s) == 0))
