@@ -69,3 +69,14 @@ def test_war_2027_covers_every_simulated_player():
     import metrics
     w = metrics.war_2027(metrics.hitters(), metrics.pitchers())
     assert len(w) == len(HITTERS) + len(PITCHERS) and w.war.notna().all()
+
+
+def test_fielding_ledger_balances():
+    import metrics
+    pos, players = metrics.fielding_ledger()
+    # 자리별 합과 선수별 합이 같고, 순손익은 실책 몫과 범위 몫으로 나뉜다
+    assert np.allclose(pos.groupby("team").net.sum(), players.groupby("team").runs.sum())
+    assert np.allclose(pos.gain + pos.loss, pos.net)
+    split = pos.dropna(subset="error_runs")
+    assert np.allclose(split.error_runs + split.range_runs, split.net)
+    assert abs(pos[pos.team == "OB"].net.sum() + 35.5) < .1
