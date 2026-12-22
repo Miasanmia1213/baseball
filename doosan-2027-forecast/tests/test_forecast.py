@@ -2,11 +2,12 @@ import json
 import sys
 from pathlib import Path
 import numpy as np
+import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from forecast.league import neutral_ratings, park_factors  # noqa: E402
-from forecast.season import RELIEVERS, STARTERS, run, starts, summary  # noqa: E402
+from forecast.season import HITTERS, PITCHERS, RELIEF_IP, TEAM_PA, bullpen, lineup, rotation, run, summary  # noqa: E402
 
 
 def test_every_season_is_complete():
@@ -16,10 +17,26 @@ def test_every_season_is_complete():
     assert (o["W"] + o["D"] <= 144).all()
 
 
-def test_starts_are_capped():
+def test_every_game_has_a_named_starter():
+    gs = rotation(np.random.default_rng(0), 5000)
+    assert np.allclose(gs.sum(0), 144)
+    assert gs.max() <= 30 + 1e-6
+
+
+def test_playing_time_adds_up():
     rng = np.random.default_rng(0)
-    for p in STARTERS.itertuples():
-        assert starts(p.name, p.starts, rng, 5000).max() <= 30
+    assert np.allclose(lineup(rng, 2000).sum(0), TEAM_PA)
+    assert np.allclose(bullpen(rng, 2000).sum(0), RELIEF_IP, rtol=.01)
+    assert HITTERS.pa.sum() == TEAM_PA and PITCHERS.relief_ip.sum() == 547
+
+
+def test_nobody_is_lumped_together():
+    names = list(HITTERS.name) + list(PITCHERS.name)
+    assert len(names) == len(set(names))
+    assert not [k for k in names if "그 외" in k or "나머지" in k or "선발" in k]
+    last = pd.read_csv(ROOT / "data/players_2026.csv")
+    stay = last[last.status_2027.str.contains("잔류")]
+    assert set(stay.name) <= set(names)
 
 
 def test_park_factors_average_one():
@@ -37,7 +54,3 @@ def test_matches_published_result():
     now = summary(run(n=10000)[3])
     assert abs(now["wins"] - published["wins"]) < 0.5
     assert abs(now["top5"] - published["top5"]) < 2.5
-
-
-def test_bullpen_covers_the_season():
-    assert abs(RELIEVERS.ip.sum() - 592) < 1

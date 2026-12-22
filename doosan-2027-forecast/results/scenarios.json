@@ -1,134 +1,204 @@
 {
  "홈런 그대로": {
-  "wins": 73.2,
-  "median": 73,
-  "p10": 62,
-  "p90": 84,
-  "top5": 63.2,
-  "first": 13.4,
-  "runs_scored": 724,
-  "runs_allowed": 694,
-  "more_runs_than_2026": 70,
-  "fewer_allowed_than_2026": 18
- },
- "홈런 +30%": {
-  "wins": 73.3,
-  "median": 73,
-  "p10": 62,
-  "p90": 84,
-  "top5": 63.0,
-  "first": 13.8,
-  "runs_scored": 741,
-  "runs_allowed": 711
- },
- "홈런 +90%": {
-  "wins": 73.4,
-  "median": 73,
-  "p10": 62,
-  "p90": 84,
-  "top5": 63.4,
-  "first": 13.5,
-  "runs_scored": 776,
-  "runs_allowed": 744
- },
- "곽빈 시즌 결장": {
-  "wins": 69.8,
-  "median": 70,
-  "p10": 59,
-  "p90": 81,
-  "top5": 47.6,
-  "first": 6.7,
-  "runs_scored": 747,
-  "runs_allowed": 760
- },
- "곽빈 2.24": {
-  "wins": 74.5,
-  "median": 75,
-  "p10": 63,
-  "p90": 86,
-  "top5": 68.4,
-  "first": 16.6,
-  "runs_scored": 748,
-  "runs_allowed": 704
- },
- "외국인 선발 둘 다 5.20": {
-  "wins": 69.8,
-  "median": 70,
-  "p10": 59,
-  "p90": 81,
-  "top5": 47.7,
-  "first": 6.7,
-  "runs_scored": 747,
-  "runs_allowed": 760
- },
- "외국인 선발 2.90·3.20": {
-  "wins": 75.3,
-  "median": 75,
-  "p10": 64,
-  "p90": 86,
-  "top5": 72.1,
-  "first": 18.8,
-  "runs_scored": 747,
-  "runs_allowed": 693
- },
- "5선발 6.90": {
-  "wins": 70.8,
-  "median": 71,
-  "p10": 60,
-  "p90": 82,
-  "top5": 52.3,
-  "first": 8.2,
-  "runs_scored": 747,
-  "runs_allowed": 753
- },
- "5선발 4.30": {
-  "wins": 74.3,
-  "median": 74,
-  "p10": 63,
-  "p90": 85,
-  "top5": 67.9,
-  "first": 16.1,
-  "runs_scored": 748,
-  "runs_allowed": 703
- },
- "록클리어 85": {
-  "wins": 71.6,
-  "median": 72,
-  "p10": 61,
-  "p90": 83,
-  "top5": 56.4,
-  "first": 10.2,
-  "runs_scored": 727,
-  "runs_allowed": 716
- },
- "록클리어 130": {
-  "wins": 74.3,
-  "median": 74,
-  "p10": 63,
-  "p90": 85,
-  "top5": 67.6,
-  "first": 15.8,
-  "runs_scored": 760,
-  "runs_allowed": 716
- },
- "양의지 90": {
   "wins": 72.2,
   "median": 72,
   "p10": 61,
   "p90": 83,
-  "top5": 58.6,
-  "first": 11.2,
-  "runs_scored": 733,
-  "runs_allowed": 716
+  "top5": 59.0,
+  "first": 11.0,
+  "runs_scored": 722,
+  "runs_allowed": 704,
+  "more_runs_than_2026": 69,
+  "fewer_allowed_than_2026": 13
  },
- "양의지 130": {
-  "wins": 74.0,
+ "홈런 +30%": {
+  "wins": 72.2,
+  "median": 72,
+  "p10": 61,
+  "p90": 83,
+  "top5": 59.1,
+  "first": 10.8,
+  "runs_scored": 739,
+  "runs_allowed": 721
+ },
+ "홈런 +90%": {
+  "wins": 72.3,
+  "median": 72,
+  "p10": 61,
+  "p90": 83,
+  "top5": 59.4,
+  "first": 11.0,
+  "runs_scored": 774,
+  "runs_allowed": 754
+ },
+ "곽빈 시즌 결장": {
+  "wins": 69.3,
+  "median": 69,
+  "p10": 59,
+  "p90": 80,
+  "top5": 45.5,
+  "first": 5.8,
+  "runs_scored": 745,
+  "runs_allowed": 763
+ },
+ "곽빈 2.24": {
+  "wins": 73.4,
+  "median": 74,
+  "p10": 63,
+  "p90": 84,
+  "top5": 64.7,
+  "first": 13.4,
+  "runs_scored": 745,
+  "runs_allowed": 714
+ },
+ "최민석 시즌 결장": {
+  "wins": 70.7,
+  "median": 71,
+  "p10": 60,
+  "p90": 82,
+  "top5": 51.9,
+  "first": 7.9,
+  "runs_scored": 746,
+  "runs_allowed": 747
+ },
+ "최민석 3.20": {
+  "wins": 73.3,
+  "median": 73,
+  "p10": 62,
+  "p90": 84,
+  "top5": 63.4,
+  "first": 13.1,
+  "runs_scored": 745,
+  "runs_allowed": 715
+ },
+ "외국인 선발 둘 다 5.20": {
+  "wins": 68.8,
+  "median": 69,
+  "p10": 58,
+  "p90": 80,
+  "top5": 43.0,
+  "first": 5.2,
+  "runs_scored": 745,
+  "runs_allowed": 770
+ },
+ "외국인 선발 2.90·3.20": {
+  "wins": 74.2,
   "median": 74,
   "p10": 63,
   "p90": 85,
-  "top5": 66.4,
-  "first": 14.8,
-  "runs_scored": 756,
-  "runs_allowed": 716
+  "top5": 67.5,
+  "first": 15.3,
+  "runs_scored": 745,
+  "runs_allowed": 703
+ },
+ "최승용 6.47": {
+  "wins": 71.1,
+  "median": 71,
+  "p10": 60,
+  "p90": 82,
+  "top5": 54.0,
+  "first": 8.8,
+  "runs_scored": 745,
+  "runs_allowed": 743
+ },
+ "최승용 4.20": {
+  "wins": 73.2,
+  "median": 73,
+  "p10": 62,
+  "p90": 84,
+  "top5": 63.5,
+  "first": 12.8,
+  "runs_scored": 745,
+  "runs_allowed": 714
+ },
+ "타카다 5.50": {
+  "wins": 71.1,
+  "median": 71,
+  "p10": 60,
+  "p90": 82,
+  "top5": 53.7,
+  "first": 8.8,
+  "runs_scored": 745,
+  "runs_allowed": 741
+ },
+ "타카다 3.20": {
+  "wins": 73.8,
+  "median": 74,
+  "p10": 63,
+  "p90": 85,
+  "top5": 65.7,
+  "first": 14.2,
+  "runs_scored": 745,
+  "runs_allowed": 708
+ },
+ "박치국 이적": {
+  "wins": 72.3,
+  "median": 72,
+  "p10": 61,
+  "p90": 83,
+  "top5": 59.1,
+  "first": 11.1,
+  "runs_scored": 745,
+  "runs_allowed": 726
+ },
+ "이영하·김택연·김정우 5.00": {
+  "wins": 70.0,
+  "median": 70,
+  "p10": 59,
+  "p90": 81,
+  "top5": 48.4,
+  "first": 6.8,
+  "runs_scored": 745,
+  "runs_allowed": 755
+ },
+ "이영하·김택연·김정우 올해처럼": {
+  "wins": 74.1,
+  "median": 74,
+  "p10": 63,
+  "p90": 85,
+  "top5": 67.0,
+  "first": 15.1,
+  "runs_scored": 745,
+  "runs_allowed": 704
+ },
+ "록클리어 85": {
+  "wins": 70.6,
+  "median": 71,
+  "p10": 60,
+  "p90": 82,
+  "top5": 51.7,
+  "first": 8.3,
+  "runs_scored": 725,
+  "runs_allowed": 727
+ },
+ "록클리어 130": {
+  "wins": 73.3,
+  "median": 73,
+  "p10": 62,
+  "p90": 84,
+  "top5": 63.4,
+  "first": 12.9,
+  "runs_scored": 757,
+  "runs_allowed": 726
+ },
+ "양의지 90": {
+  "wins": 71.1,
+  "median": 71,
+  "p10": 60,
+  "p90": 82,
+  "top5": 54.0,
+  "first": 8.9,
+  "runs_scored": 730,
+  "runs_allowed": 726
+ },
+ "양의지 130": {
+  "wins": 73.0,
+  "median": 73,
+  "p10": 62,
+  "p90": 84,
+  "top5": 62.2,
+  "first": 12.2,
+  "runs_scored": 754,
+  "runs_allowed": 726
  }
 }
