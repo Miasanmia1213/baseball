@@ -5,5 +5,6 @@
 | 팀 | 칼럼 | 시뮬레이션 코드 |
 |---|---|---|
 | 두산 베어스 (KBO) | [리그에서 가장 잘 막은 팀은 왜 5위였나: 2026 두산 베어스](doosan-2027-forecast/column/README.md) | [doosan-2027-forecast](doosan-2027-forecast/) |
+| 닛폰햄 파이터스 (NPB) | [소프트뱅크만 없었다면: 2026 닛폰햄 파이터스](fighters-2027-forecast/column/README.md) | [fighters-2027-forecast](fighters-2027-forecast/) |
 
 실행 방법과 방법론은 각 폴더의 README.md와 METHODOLOGY.md에 있습니다.
