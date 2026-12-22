@@ -1,0 +1,162 @@
+{
+ "다쓰 시즌 결장": {
+  "wins": 73.5,
+  "median": 74,
+  "p10": 63,
+  "p90": 84,
+  "top3": 70.9,
+  "first": 11.8,
+  "runs_scored": 630,
+  "runs_allowed": 596
+ },
+ "기타야마 시즌 결장": {
+  "wins": 73.2,
+  "median": 73,
+  "p10": 63,
+  "p90": 84,
+  "top3": 69.9,
+  "first": 11.1,
+  "runs_scored": 631,
+  "runs_allowed": 600
+ },
+ "레이예스 시즌 결장": {
+  "wins": 70.5,
+  "median": 71,
+  "p10": 60,
+  "p90": 81,
+  "top3": 58.5,
+  "first": 7.1,
+  "runs_scored": 570,
+  "runs_allowed": 570
+ },
+ "야나가와 시즌 결장": {
+  "wins": 74.7,
+  "median": 75,
+  "p10": 64,
+  "p90": 85,
+  "top3": 75.4,
+  "first": 14.4,
+  "runs_scored": 631,
+  "runs_allowed": 582
+ },
+ "다쓰 65": {
+  "wins": 76.8,
+  "median": 77,
+  "p10": 66,
+  "p90": 87,
+  "top3": 82.2,
+  "first": 20.0,
+  "runs_scored": 631,
+  "runs_allowed": 559
+ },
+ "아리하라 125": {
+  "wins": 75.1,
+  "median": 75,
+  "p10": 64,
+  "p90": 86,
+  "top3": 76.4,
+  "first": 15.3,
+  "runs_scored": 631,
+  "runs_allowed": 579
+ },
+ "호소노·후쿠시마 80": {
+  "wins": 76.8,
+  "median": 77,
+  "p10": 66,
+  "p90": 87,
+  "top3": 82.2,
+  "first": 19.5,
+  "runs_scored": 631,
+  "runs_allowed": 560
+ },
+ "호소노·후쿠시마 125": {
+  "wins": 73.5,
+  "median": 74,
+  "p10": 63,
+  "p90": 84,
+  "top3": 70.7,
+  "first": 11.6,
+  "runs_scored": 631,
+  "runs_allowed": 596
+ },
+ "레이예스 175": {
+  "wins": 76.6,
+  "median": 77,
+  "p10": 66,
+  "p90": 87,
+  "top3": 81.6,
+  "first": 19.2,
+  "runs_scored": 641,
+  "runs_allowed": 570
+ },
+ "레이예스 120": {
+  "wins": 74.0,
+  "median": 74,
+  "p10": 64,
+  "p90": 84,
+  "top3": 73.2,
+  "first": 12.7,
+  "runs_scored": 610,
+  "runs_allowed": 570
+ },
+ "기요미야·만나미 140": {
+  "wins": 77.2,
+  "median": 77,
+  "p10": 67,
+  "p90": 88,
+  "top3": 83.4,
+  "first": 20.5,
+  "runs_scored": 648,
+  "runs_allowed": 570
+ },
+ "미즈노 100": {
+  "wins": 75.1,
+  "median": 75,
+  "p10": 65,
+  "p90": 86,
+  "top3": 76.7,
+  "first": 15.2,
+  "runs_scored": 622,
+  "runs_allowed": 570
+ },
+ "이토가 남았다면": {
+  "wins": 77.6,
+  "median": 78,
+  "p10": 67,
+  "p90": 88,
+  "top3": 84.5,
+  "first": 21.9,
+  "runs_scored": 631,
+  "runs_allowed": 549
+ },
+ "레이니 70": {
+  "wins": 76.2,
+  "median": 76,
+  "p10": 66,
+  "p90": 87,
+  "top3": 79.8,
+  "first": 18.1,
+  "runs_scored": 631,
+  "runs_allowed": 566
+ },
+ "레이니 115": {
+  "wins": 75.5,
+  "median": 76,
+  "p10": 65,
+  "p90": 86,
+  "top3": 77.8,
+  "first": 16.2,
+  "runs_scored": 631,
+  "runs_allowed": 574
+ },
+ "다른 팀 이적 없음": {
+  "wins": 75.1,
+  "median": 75,
+  "p10": 64,
+  "p90": 86,
+  "top3": 74.8,
+  "first": 18.6,
+  "runs_scored": 625,
+  "runs_allowed": 572
+ }
+}
