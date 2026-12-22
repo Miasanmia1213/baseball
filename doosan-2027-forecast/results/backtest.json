@@ -1,0 +1,42 @@
+{
+ "fit": {
+  "off": {
+   "carry": 0.479,
+   "resid_sd": 0.0841
+  },
+  "def": {
+   "carry": 0.304,
+   "resid_sd": 0.0885
+  }
+ },
+ "mae": 7.88,
+ "mae_all_72": 8.77,
+ "cover80": 0.773,
+ "cover50": 0.455,
+ "top5_calibration": [
+  {
+   "bin": "(0.0, 0.35]",
+   "n": 21,
+   "predicted": 0.26,
+   "actual": 0.19
+  },
+  {
+   "bin": "(0.35, 0.5]",
+   "n": 36,
+   "predicted": 0.44,
+   "actual": 0.47
+  },
+  {
+   "bin": "(0.5, 0.65]",
+   "n": 29,
+   "predicted": 0.56,
+   "actual": 0.55
+  },
+  {
+   "bin": "(0.65, 1.0]",
+   "n": 24,
+   "predicted": 0.73,
+   "actual": 0.75
+  }
+ ]
+}
