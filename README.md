@@ -1,9 +1,9 @@
 # baseball
 
-야구 팀별 시즌 분석과 예측 시뮬레이션 코드 모음입니다. 팀마다 폴더를 따로 둡니다.
+야구 팀별 시즌 분석 칼럼과 예측 시뮬레이션 코드 모음입니다. 팀마다 폴더를 따로 두고, 칼럼은 각 폴더의 `column/`에 차트와 함께 넣습니다.
 
-| 폴더 | 내용 |
-|---|---|
-| [doosan-2027-forecast](doosan-2027-forecast/) | 두산 베어스 2027시즌 몬테카를로 시뮬레이션 (KBO) |
+| 팀 | 칼럼 | 시뮬레이션 코드 |
+|---|---|---|
+| 두산 베어스 (KBO) | [리그에서 가장 잘 막은 팀은 왜 5위였나: 2026 두산 베어스](doosan-2027-forecast/column/README.md) | [doosan-2027-forecast](doosan-2027-forecast/) |
 
 실행 방법과 방법론은 각 폴더의 README.md와 METHODOLOGY.md에 있습니다.
