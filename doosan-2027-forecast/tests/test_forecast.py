@@ -54,3 +54,18 @@ def test_matches_published_result():
     now = summary(run(n=10000)[3])
     assert abs(now["wins"] - published["wins"]) < 0.5
     assert abs(now["top5"] - published["top5"]) < 2.5
+
+
+def test_war_adds_up_to_the_league_total():
+    import metrics
+    h, p = metrics.hitters(), metrics.pitchers()
+    # 수비 득점은 0으로 맞추지 않아 합계가 0.5승쯤 벗어난다
+    for col in ("fwar", "ra9_war"):
+        assert abs(h.war.sum() + p[col].sum() - metrics.LEAGUE_WAR) < 1
+    assert abs(h.bat.sum()) < 1e-6 and abs(h.bsr.sum()) < 1e-6 and abs(h.pos_adj.sum()) < 1e-6
+
+
+def test_war_2027_covers_every_simulated_player():
+    import metrics
+    w = metrics.war_2027(metrics.hitters(), metrics.pitchers())
+    assert len(w) == len(HITTERS) + len(PITCHERS) and w.war.notna().all()
