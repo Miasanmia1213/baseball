@@ -2,7 +2,7 @@
 
 컵스 타자 16명과 투수 31명의 2027년 예상치에서 출발해 메이저리그 한 시즌(30개 팀, 실제 일정 2,430경기)과 포스트시즌을 4만 번 돌리고, 승수와 포스트시즌 확률을 계산합니다. 예상치에는 Statcast의 기대 성적과 트리플A·더블A 기록이 들어갑니다.
 
-**칼럼: [850점을 낸 팀의 마지막 1점: 2026 시카고 컵스](column/README.md)** (차트 79개 포함)
+**칼럼: [850점을 낸 팀의 마지막 1점: 2026 시카고 컵스](column/README.md)** (차트 84개, 사진 32장, [사진 출처](column/PHOTO_CREDITS.md))
 
 | | 결과 |
 |---|---|
@@ -32,7 +32,7 @@ python -m pytest -q
 
 | 파일 | 내용 |
 |---|---|
-| `cubs_hitters.csv` | 컵스 타자별 역할, 계획한 타석(`pa`), 남는 타석을 나누는 비중(`weight`) |
+| `cubs_hitters.csv` | 컵스 타자별 역할, 주 포지션(`pos`, WAR의 포지션 조정에만 사용), 계획한 타석(`pa`), 남는 타석을 나누는 비중(`weight`) |
 | `cubs_pitchers.csv` | 컵스 투수별 역할, 계획한 선발 등판과 구원 이닝, 남는 몫의 비중 |
 | `rosters.csv` | 2017~2027시즌 직전 12월 22일의 30개 팀 40인 명단 |
 | `hitters_history.csv`, `pitchers_history.csv` | 2015~2026년 메이저리그 선수별 시즌 기록과 기대 성적 |
@@ -63,7 +63,8 @@ METHODOLOGY.md           계산 방법과 가정, 한계
 ## 데이터 출처
 
 - 선수와 팀 기록, 명단, 일정: MLB Stats API
-- 기대 성적(xwOBA, xERA)과 칼럼의 투구·타구 분석: Baseball Savant의 메이저리그·트리플A Statcast
+- 기대 성적(xwOBA, xERA)과 칼럼의 투구·타구 분석, OAA·FRV·프레이밍: Baseball Savant의 메이저리그·트리플A Statcast
+- 칼럼의 OPS+·ERA+·bWAR·DRS: Baseball-Reference 공개 자료
 - 일본 기록: NPB 공식 홈페이지(npb.jp)
 
 투구 단위 원자료는 저장소에 넣지 않았고 집계값만 있습니다. 예측은 재미와 분석을 위한 것이며 구단이나 메이저리그와 관계가 없습니다.
